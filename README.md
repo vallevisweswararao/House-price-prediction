@@ -101,7 +101,7 @@ Step 5: Open in Browser
 
 Open the following address in your browser:
 
-http://127.0.0.1:5000/
+ https://house-price-prediction-p2vk.onrender.com
 
 Step 6: Predict House Price
 
